@@ -1,0 +1,68 @@
+> 
+> Welcome to your Zoo "SafeZoo"!
+> This zoo has a size of 2 x 2!
+> 
+>     1   2  
+>   +---+---+
+> 1 |       |
+>   +   +   +
+> 2 |       |
+>   +---+---+
+> 
+> What do you want to do?
+?  > 
+< build savanna 1 1 2 1
+> 
+>     1   2  
+>   +---+---+
+> 1 |S   S  |
+>   +---+---+
+> 2 |       |
+>   +---+---+
+> 
+> What do you want to do?
+?  > 
+< build savanna 1 2 2 1
+> 
+>     1   2  
+>   +---+---+
+> 1 |S   S  |
+>   +---+---+
+> 2 |S   S  |
+>   +---+---+
+> 
+> What do you want to do?
+?  > 
+< buy alex 1 1
+> 
+>     1   2  
+>   +---+---+
+> 1 |SLi S  |
+>   +---+---+
+> 2 |S   S  |
+>   +---+---+
+> 
+> What do you want to do?
+?  > 
+< buy melman 1 1
+> [ERROR] This animal is not allowed here!
+> 
+> What do you want to do?
+?  > 
+< buy hans 1 2
+> 
+>     1   2  
+>   +---+---+
+> 1 |SLi S  |
+>   +---+---+
+> 2 |SGi S  |
+>   +---+---+
+> 
+> What do you want to do?
+?  > 
+< buy eisi 2 2
+> [ERROR] This animal is not allowed here!
+> 
+> What do you want to do?
+?  > 
+< quit

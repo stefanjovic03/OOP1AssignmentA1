@@ -1,0 +1,264 @@
+> 
+> Welcome to your Zoo "zOOP"!
+> This zoo has a size of 3 x 3!
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |           |
+>   +   +   +   +
+> 2 |           |
+>   +   +   +   +
+> 3 |           |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< info
+> Zoo Name: zOOP
+> Money: 200000 coin(s)
+> Number of Animals: 0
+> Empty fields: 9
+> Empty enclosures: 0
+> 
+> What do you want to do?
+?  > 
+< shop 
+> Welcome to the "shOOP"!
+> 
+> The following are our prices for the given enclosure types per field:
+> - Savanna:   1000 coins
+> - Forest:    3000 coins
+> - Aquarium: 10000 coins
+> 
+> We have the following animals for sale:
+> - Lion "Eisi": 7000 coins
+> - Giraffe "Hans": 5100 coins
+> - Gorilla "Lukas": 1975 coins
+> - Dolphin "Felix": 9900 coins
+> - Lion "Nala": 6000 coins
+> - Giraffe "Melman": 5300 coins
+> - Lion "Alex": 6500 coins
+> - Giraffe "Lana": 5000 coins
+> - Gorilla "Ralf": 1980 coins
+> 
+> What do you want to do?
+?  > 
+< build forest 1 1 1 1
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |F  |       |
+>   +---+   +   +
+> 2 |           |
+>   +   +   +   +
+> 3 |           |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< build savanna 1 2 1 1
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |F  |       |
+>   +---+   +   +
+> 2 |S  |       |
+>   +---+   +   +
+> 3 |           |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< build forest 1 3 1 1
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |F  |       |
+>   +---+   +   +
+> 2 |S  |       |
+>   +---+   +   +
+> 3 |F  |       |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< build savanna 2 1 2 2
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |F  |S   S  |
+>   +---+   +   +
+> 2 |S  |S   S  |
+>   +---+---+---+
+> 3 |F  |       |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< info          
+> Zoo Name: zOOP
+> Money: 189000 coin(s)
+> Number of Animals: 0
+> Empty fields: 2
+> Empty enclosures: 4
+> 
+> What do you want to do?
+?  > 
+< buy eisi 1 2   
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |F  |S   S  |
+>   +---+   +   +
+> 2 |SLi|S   S  |
+>   +---+---+---+
+> 3 |F  |       |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< buy lukas 1 1
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |FGo|S   S  |
+>   +---+   +   +
+> 2 |SLi|S   S  |
+>   +---+---+---+
+> 3 |F  |       |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< info
+> Zoo Name: zOOP
+> Money: 180025 coin(s)
+> Number of Animals: 2
+> Empty fields: 2
+> Empty enclosures: 2
+> 
+> What do you want to do?
+?  > 
+< build aquarium 3 3 1 1
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |FGo|S   S  |
+>   +---+   +   +
+> 2 |SLi|S   S  |
+>   +---+---+---+
+> 3 |F  |   |A  |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< info
+> Zoo Name: zOOP
+> Money: 170025 coin(s)
+> Number of Animals: 2
+> Empty fields: 1
+> Empty enclosures: 3
+> 
+> What do you want to do?
+?  > 
+< buy feliX 3 3
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |FGo|S   S  |
+>   +---+   +   +
+> 2 |SLi|S   S  |
+>   +---+---+---+
+> 3 |F  |   |ADo|
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< info
+> Zoo Name: zOOP
+> Money: 160125 coin(s)
+> Number of Animals: 3
+> Empty fields: 1
+> Empty enclosures: 2
+> 
+> What do you want to do?
+?  > 
+< shop
+> Welcome to the "shOOP"!
+> 
+> The following are our prices for the given enclosure types per field:
+> - Savanna:   1000 coins
+> - Forest:    3000 coins
+> - Aquarium: 10000 coins
+> 
+> We have the following animals for sale:
+> - Giraffe "Hans": 5100 coins
+> - Lion "Nala": 6000 coins
+> - Giraffe "Melman": 5300 coins
+> - Lion "Alex": 6500 coins
+> - Giraffe "Lana": 5000 coins
+> - Gorilla "Ralf": 1980 coins
+> 
+> What do you want to do?
+?  > 
+< buy hans 2 2
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |FGo|SGi S  |
+>   +---+   +   +
+> 2 |SLi|S   S  |
+>   +---+---+---+
+> 3 |F  |   |ADo|
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< info
+> Zoo Name: zOOP
+> Money: 155025 coin(s)
+> Number of Animals: 4
+> Empty fields: 1
+> Empty enclosures: 1
+> 
+> What do you want to do?
+?  > 
+< buy lana 2 2
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |FGo|SGi SGi|
+>   +---+   +   +
+> 2 |SLi|S   S  |
+>   +---+---+---+
+> 3 |F  |   |ADo|
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< info
+> Zoo Name: zOOP
+> Money: 150025 coin(s)
+> Number of Animals: 5
+> Empty fields: 1
+> Empty enclosures: 1
+> 
+> What do you want to do?
+?  > 
+< shop
+> Welcome to the "shOOP"!
+> 
+> The following are our prices for the given enclosure types per field:
+> - Savanna:   1000 coins
+> - Forest:    3000 coins
+> - Aquarium: 10000 coins
+> 
+> We have the following animals for sale:
+> - Lion "Nala": 6000 coins
+> - Giraffe "Melman": 5300 coins
+> - Lion "Alex": 6500 coins
+> - Gorilla "Ralf": 1980 coins
+> 
+> What do you want to do?
+?  > 
+< quit

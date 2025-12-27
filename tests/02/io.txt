@@ -1,0 +1,25 @@
+> 
+> Welcome to your Zoo "zOOP"!
+> This zoo has a size of 3 x 3!
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |           |
+>   +   +   +   +
+> 2 |           |
+>   +   +   +   +
+> 3 |           |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< info
+> Zoo Name: zOOP
+> Money: 20000 coin(s)
+> Number of Animals: 0
+> Empty fields: 9
+> Empty enclosures: 0
+> 
+> What do you want to do?
+?  > 
+< quit

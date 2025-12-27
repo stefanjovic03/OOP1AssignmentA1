@@ -1,0 +1,241 @@
+> 
+> Welcome to your Zoo "zOOP"!
+> This zoo has a size of 3 x 3!
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |           |
+>   +   +   +   +
+> 2 |           |
+>   +   +   +   +
+> 3 |           |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< build aquarium 1 1 1 1
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |A  |       |
+>   +---+   +   +
+> 2 |           |
+>   +   +   +   +
+> 3 |           |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< buy felix 1 1
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |ADo|       |
+>   +---+   +   +
+> 2 |           |
+>   +   +   +   +
+> 3 |           |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< rate
+> Individual ratings of enclosures:
+> - Aquarium (1/1): 7
+> Your zoo has an overall rating of 7!
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |ADo|       |
+>   +---+   +   +
+> 2 |           |
+>   +   +   +   +
+> 3 |           |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< build forest 2 1 1 2
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |ADo|F  |   |
+>   +---+   +   +
+> 2 |   |F  |   |
+>   +   +---+   +
+> 3 |           |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< rate
+> Individual ratings of enclosures:
+> - Aquarium (1/1): 3
+> - Forest (2/1): 4
+> Your zoo has an overall rating of 7!
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |ADo|F  |   |
+>   +---+   +   +
+> 2 |   |F  |   |
+>   +   +---+   +
+> 3 |           |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< buy lukas 2 1
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |ADo|FGo|   |
+>   +---+   +   +
+> 2 |   |F  |   |
+>   +   +---+   +
+> 3 |           |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< build savanna 1 3 3 1
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |ADo|FGo|   |
+>   +---+   +   +
+> 2 |   |F  |   |
+>   +---+---+---+
+> 3 |S   S   S  |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< rate
+> Individual ratings of enclosures:
+> - Aquarium (1/1): 3
+> - Forest (2/1): 8
+> - Savanna (1/3): 6
+> Your zoo has an overall rating of 17!
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |ADo|FGo|   |
+>   +---+   +   +
+> 2 |   |F  |   |
+>   +---+---+---+
+> 3 |S   S   S  |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< build savanna 3 1 1 2
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |ADo|FGo|S  |
+>   +---+   +   +
+> 2 |   |F  |S  |
+>   +---+---+---+
+> 3 |S   S   S  |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< buy eisi 3 1
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |ADo|FGo|SLi|
+>   +---+   +   +
+> 2 |   |F  |S  |
+>   +---+---+---+
+> 3 |S   S   S  |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< rate
+> Individual ratings of enclosures:
+> - Aquarium (1/1): 3
+> - Forest (2/1): 8
+> - Savanna (3/1): 8
+> - Savanna (1/3): 6
+> Your zoo has an overall rating of 25!
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |ADo|FGo|SLi|
+>   +---+   +   +
+> 2 |   |F  |S  |
+>   +---+---+---+
+> 3 |S   S   S  |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< buy nala 3 1
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |ADo|FGo|SLi|
+>   +---+   +   +
+> 2 |   |F  |SLi|
+>   +---+---+---+
+> 3 |S   S   S  |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< rate
+> Individual ratings of enclosures:
+> - Aquarium (1/1): 3
+> - Forest (2/1): 8
+> - Savanna (3/1): 8
+> - Savanna (1/3): 6
+> Your zoo has an overall rating of 25!
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |ADo|FGo|SLi|
+>   +---+   +   +
+> 2 |   |F  |SLi|
+>   +---+---+---+
+> 3 |S   S   S  |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< buy hans 1 3
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |ADo|FGo|SLi|
+>   +---+   +   +
+> 2 |   |F  |SLi|
+>   +---+---+---+
+> 3 |SGi S   S  |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< rate
+> Individual ratings of enclosures:
+> - Aquarium (1/1): 3
+> - Forest (2/1): 8
+> - Savanna (3/1): 8
+> - Savanna (1/3): 9
+> Your zoo has an overall rating of 28!
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |ADo|FGo|SLi|
+>   +---+   +   +
+> 2 |   |F  |SLi|
+>   +---+---+---+
+> 3 |SGi S   S  |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< quit

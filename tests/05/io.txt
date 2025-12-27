@@ -1,0 +1,61 @@
+> 
+> Welcome to your Zoo "LuxuryZooP"!
+> This zoo has a size of 3 x 3!
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |           |
+>   +   +   +   +
+> 2 |           |
+>   +   +   +   +
+> 3 |           |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< build aquarium 1 1 3 1
+> [ERROR] There is not enough money!
+> 
+> What do you want to do?
+?  > 
+< build aquarium 1 1 1 1
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |A  |       |
+>   +---+   +   +
+> 2 |           |
+>   +   +   +   +
+> 3 |           |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< info   
+> Zoo Name: LuxuryZooP
+> Money: 10000 coin(s)
+> Number of Animals: 0
+> Empty fields: 8
+> Empty enclosures: 1
+> 
+> What do you want to do?
+?  > 
+< build savanna 3 3 1 1
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |A  |       |
+>   +---+   +   +
+> 2 |           |
+>   +   +   +---+
+> 3 |       |S  |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< buy felix 1 1
+> [ERROR] There is not enough money!
+> 
+> What do you want to do?
+?  > 
+< quit

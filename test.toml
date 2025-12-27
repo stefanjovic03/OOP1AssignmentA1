@@ -1,0 +1,100 @@
+[project_definition]
+binary_path = "./a1"
+makefile_path = "."
+make_targets = ["all"]
+project_name = "a1"
+global_timeout = 20
+
+################################################################################
+## public test cases
+##
+
+[[testcases]]
+name = "Invalid file"
+description = "Shop config not there"
+type = "OrdIO"
+io_file = "tests/01/io.txt"
+io_prompt = "s*>\\s*$"
+exp_exit_code = 2
+argv = ["zOOP", "configs/not_there.csv", "20000", "3", "3"]
+
+[[testcases]]
+name = "Info"
+description = "Got all the info"
+type = "OrdIO"
+io_file = "tests/02/io.txt"
+io_prompt = "s*>\\s*$"
+exp_exit_code = 0
+argv = ["zOOP", "configs/config_02.csv", "20000", "3", "3"]
+
+[[testcases]]
+name = "Build"
+description = "... still building"
+type = "OrdIO"
+io_file = "tests/03/io.txt"
+io_prompt = "s*>\\s*$"
+exp_exit_code = 0
+argv = ["zOOP", "configs/config_03.csv", "200000", "4", "4"]
+
+[[testcases]]
+name = "Buy"
+description = "Buy animals"
+type = "OrdIO"
+io_file = "tests/04/io.txt"
+io_prompt = "s*>\\s*$"
+exp_exit_code = 0
+argv = ["zOOP", "configs/config_04.csv", "200000", "4", "4"]
+
+[[testcases]]
+name = "Out of money"
+description = "Aquarium is way too expensive"
+type = "OrdIO"
+io_file = "tests/05/io.txt"
+io_prompt = "s*>\\s*$"
+exp_exit_code = 0
+argv = ["LuxuryZooP", "configs/config_05.csv", "20000", "3", "3"]
+
+[[testcases]]
+name = "shop"
+description = "Got all the shop info"
+type = "OrdIO"
+io_file = "tests/06/io.txt"
+io_prompt = "s*>\\s*$"
+exp_exit_code = 0
+argv = ["zOOP", "configs/config_06.csv", "20000", "3", "3"]
+
+[[testcases]]
+name = "Safe Zoo"
+description = "Lion might eat giraffe"
+type = "OrdIO"
+io_file = "tests/07/io.txt"
+io_prompt = "s*>\\s*$"
+exp_exit_code = 0
+argv = ["SafeZoo", "configs/config_07.csv", "200000", "2", "2"]
+
+[[testcases]]
+name = "Big info"
+description = "Now we know"
+type = "OrdIO"
+io_file = "tests/08/io.txt"
+io_prompt = "s*>\\s*$"
+exp_exit_code = 0
+argv = ["zOOP", "configs/config_08.csv", "200000", "3", "3"]
+
+[[testcases]]
+name = "Rate"
+description = "The good and the bad"
+type = "OrdIO"
+io_file = "tests/09/io.txt"
+io_prompt = "s*>\\s*$"
+exp_exit_code = 0
+argv = ["zOOP", "configs/config_09.csv", "200000", "3", "3"]
+
+[[testcases]]
+name = "Good mix"
+description = "Try some commands"
+type = "OrdIO"
+io_file = "tests/10/io.txt"
+io_prompt = "s*>\\s*$"
+exp_exit_code = 0
+argv = ["zOOP", "configs/config_10.csv", "200000", "3", "3"]

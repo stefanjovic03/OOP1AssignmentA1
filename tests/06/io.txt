@@ -1,0 +1,32 @@
+> 
+> Welcome to your Zoo "zOOP"!
+> This zoo has a size of 3 x 3!
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |           |
+>   +   +   +   +
+> 2 |           |
+>   +   +   +   +
+> 3 |           |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< shop
+> Welcome to the "shOOP"!
+> 
+> The following are our prices for the given enclosure types per field:
+> - Savanna:   1000 coins
+> - Forest:    3000 coins
+> - Aquarium: 10000 coins
+> 
+> We have the following animals for sale:
+> - Lion "Eisi": 7000 coins
+> - Giraffe "Hans": 5100 coins
+> - Gorilla "Lukas": 1975 coins
+> - Dolphin "Felix": 9900 coins
+> 
+> What do you want to do?
+?  > 
+< quit

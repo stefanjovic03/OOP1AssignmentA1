@@ -1,0 +1,189 @@
+> 
+> Welcome to your Zoo "zOOP"!
+> This zoo has a size of 3 x 3!
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |           |
+>   +   +   +   +
+> 2 |           |
+>   +   +   +   +
+> 3 |           |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< info
+> Zoo Name: zOOP
+> Money: 200000 coin(s)
+> Number of Animals: 0
+> Empty fields: 9
+> Empty enclosures: 0
+> 
+> What do you want to do?
+?  > 
+< shop
+> Welcome to the "shOOPi"!
+> 
+> The following are our prices for the given enclosure types per field:
+> - Savanna:   1000 coins
+> - Forest:    3000 coins
+> - Aquarium: 10000 coins
+> 
+> We have the following animals for sale:
+> - Lion "Eisi": 7000 coins
+> - Lion "Nala": 6000 coins
+> - Giraffe "Lana": 5000 coins
+> - Giraffe "Hans": 5100 coins
+> - Gorilla "Lukas": 1975 coins
+> - Gorilla "Ralf": 1980 coins
+> 
+> What do you want to do?
+?  > 
+< map
+> 
+> What do you want to do?
+?  > 
+< build savanna 1 1 2 3 
+> 
+> What do you want to do?
+?  > 
+< build savanna 3 1 1 1
+> 
+> What do you want to do?
+?  > 
+< map
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |S   S  |S  |
+>   +   +   +---+
+> 2 |S   S  |   |
+>   +   +   +   +
+> 3 |S   S  |   |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< build 3 2 1 2
+> [ERROR] Wrong number of parameters for this command!
+> 
+> What do you want to do?
+?  > 
+< build forest 3 2 1 2
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |S   S  |S  |
+>   +   +   +---+
+> 2 |S   S  |F  |
+>   +   +   +   +
+> 3 |S   S  |F  |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< rate
+> Individual ratings of enclosures:
+> - Savanna (1/1): 24
+> - Savanna (3/1): 2
+> - Forest (3/2): 4
+> Your zoo has an overall rating of 30!
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |S   S  |S  |
+>   +   +   +---+
+> 2 |S   S  |F  |
+>   +   +   +   +
+> 3 |S   S  |F  |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< buy hans 1 1
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |SGi S  |S  |
+>   +   +   +---+
+> 2 |S   S  |F  |
+>   +   +   +   +
+> 3 |S   S  |F  |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< buy nala 3 1
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |SGi S  |SLi|
+>   +   +   +---+
+> 2 |S   S  |F  |
+>   +   +   +   +
+> 3 |S   S  |F  |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< rate
+> Individual ratings of enclosures:
+> - Savanna (1/1): 30
+> - Savanna (3/1): 4
+> - Forest (3/2): 4
+> Your zoo has an overall rating of 38!
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |SGi S  |SLi|
+>   +   +   +---+
+> 2 |S   S  |F  |
+>   +   +   +   +
+> 3 |S   S  |F  |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< shop
+> Welcome to the "shOOPi"!
+> 
+> The following are our prices for the given enclosure types per field:
+> - Savanna:   1000 coins
+> - Forest:    3000 coins
+> - Aquarium: 10000 coins
+> 
+> We have the following animals for sale:
+> - Lion "Eisi": 7000 coins
+> - Giraffe "Lana": 5000 coins
+> - Gorilla "Lukas": 1975 coins
+> - Gorilla "Ralf": 1980 coins
+> 
+> What do you want to do?
+?  > 
+< info 3 1
+> Enclosure: Savanna
+> List of inhabitants:
+> - Lion "Nala" of age 6: Mane length is 10 cm!
+> 
+> What do you want to do?
+?  > 
+< rate
+> Individual ratings of enclosures:
+> - Savanna (1/1): 30
+> - Savanna (3/1): 4
+> - Forest (3/2): 4
+> Your zoo has an overall rating of 38!
+> 
+>     1   2   3  
+>   +---+---+---+
+> 1 |SGi S  |SLi|
+>   +   +   +---+
+> 2 |S   S  |F  |
+>   +   +   +   +
+> 3 |S   S  |F  |
+>   +---+---+---+
+> 
+> What do you want to do?
+?  > 
+< quit
